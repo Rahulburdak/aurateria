@@ -1,0 +1,174 @@
+#learn_grow_contaier{
+    padding: 5rem;
+
+}
+
+#learn_grow_contaier .learn-heading h1{
+    text-align: center;
+    color: var(--primary2-color);
+    font-size: 3rem;
+    /* line-height: 1.35cap; */
+}
+
+#learn_grow_contaier  .learn-slider{
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    gap: 6rem;
+}
+
+
+#learn_grow_contaier  .learn-slider .the2020{
+    display: flex;
+    justify-content: center;
+}
+
+#learn_grow_contaier  .learn-slider .the2020 h1{
+    display: inline-block;
+    font-size: 7rem;
+    font-weight: 800;
+}
+#learn_grow_contaier  .learn-slider .the2020 h1:last-child{
+    color: var(--primary2-color);
+    top: 0;
+    left: 0;
+    transition: all ease-in-out .7s;
+    position: relative;
+}
+
+
+#learn_grow_contaier  .learn-slider .the2020 h1:first-child{
+    color: var(--secondary-color);
+}
+
+
+#learn_grow_contaier  .learn-slider .learn-scroller-wrapper {
+    display: flex;
+    gap: 10rem;
+    overflow: hidden;
+    transform: translateX(30%); 
+    width: fit-content;
+    padding: 2rem;
+    transition: transform 0.3s ease-in-out;
+  }
+
+#learn_grow_contaier  .learn-slider .learn-scroller-wrapper .learn-scroll-card{
+    display: flex;
+    gap: 2rem;
+    align-items: start;
+}
+
+#learn_grow_contaier  .learn-slider .learn-scroller-wrapper .learn-scroll-card h1{
+    font-size: 7rem;
+    color: var(--primary2-color);
+    font-weight: 800;
+}
+
+#learn_grow_contaier  .learn-slider .learn-scroller-wrapper .learn-scroll-card .inner-card{
+    /* width: 320px; */
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    
+    gap: 1rem;
+    padding: 1rem;
+}
+
+
+#learn_grow_contaier  .learn-slider .learn-scroller-wrapper .learn-scroll-card .inner-card h3{
+    font-size: 3rem;
+    text-transform: uppercase;
+    color: var(--secondary-color);
+}
+
+#learn_grow_contaier  .learn-slider .learn-scroller-wrapper .learn-scroll-card .inner-card p{
+    font-size: .95rem;
+    color: var(--white-gray-color);
+}
+
+
+#learn_grow_contaier  .learn-slider .learn-scroller-wrapper .learn-scroll-card .learn-remove-h1{
+    opacity: 0;
+}
+
+
+.animate-in {
+    animation: fadeIn 0.6s forwards;
+  }
+  
+  .animate-out {
+    animation: fadeOut 0.6s forwards;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  @keyframes fadeOut {
+    from { opacity: 1; transform: translateY(0); }
+    to { opacity: 0; transform: translateY(-20px); }
+  }
+
+
+  @media only screen and (max-width : 1000px){
+    #learn_grow_contaier{
+        padding: 4.5rem;
+    }
+    
+    #learn_grow_contaier .learn-heading h1{
+        font-size: 2.8rem;
+    }
+  }
+
+  @media only screen and (max-width : 800px){
+    #learn_grow_contaier{
+        padding: 4rem;
+    }
+    
+    #learn_grow_contaier .learn-heading h1{
+        font-size: 2.5rem;
+    }
+  }
+
+  @media only screen and (max-width : 700px){
+    #learn_grow_contaier{
+        padding: 3.5rem;
+    }
+    
+    #learn_grow_contaier .learn-heading h1{
+        font-size: 2.2rem;
+    }
+  }
+
+  @media only screen and (max-width : 600px){
+    #learn_grow_contaier{
+        padding: 3rem;
+    }
+    
+    #learn_grow_contaier .learn-heading h1{
+        font-size: 2rem;
+    }
+  }
+
+  @media only screen and (max-width : 500px){
+    #learn_grow_contaier{
+        padding: 2.5rem;
+    }
+    
+    #learn_grow_contaier .learn-heading h1{
+        font-size: 1.8rem;
+    }
+  }
+
+  @media only screen and (max-width : 400px){
+    #learn_grow_contaier{
+        padding: 2rem;
+    }
+    
+    #learn_grow_contaier .learn-heading h1{
+        font-size: 1.5rem;
+    }
+  }

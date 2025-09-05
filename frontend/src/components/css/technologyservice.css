@@ -1,0 +1,246 @@
+#technology_service_container{
+    padding: 5rem;
+    margin-top: 2rem;
+}
+
+#technology_service_container h1{
+    font-size: 3rem;
+    text-align: center;
+    color: var(--secondary-color);
+}
+
+#technology_service_container p{
+    font-size: 1rem;
+    color: var(--primary-color);
+    text-align: center;
+    width: 80%;
+    margin-left: 10%;
+    margin-block: 1rem 2rem;
+}
+
+#technology_service_container .technology-wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 0rem;
+
+}
+
+#technology_service_container .technology-wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 0rem !important;
+
+}
+#technology_service_container .technology-wrapper .technology-card{
+    display: flex;
+    height:fit-content !important;
+    align-items: stretch;
+    padding: 0rem !important;
+}
+
+
+#technology_service_container .technology-wrapper .technology-card:nth-child(even){
+   flex-direction: row;
+}
+
+#technology_service_container .technology-wrapper .technology-card:nth-child(odd){
+   flex-direction: row-reverse;
+}
+#technology_service_container .technology-wrapper .technology-card button{
+    width: fit-content;
+}
+#technology_service_container .technology-wrapper .technology-card figure {
+    width: 50%;
+    height: 400px;
+    overflow: hidden;
+}
+#technology_service_container .technology-wrapper .technology-card article {
+    width: calc(100% - 50%);
+    height: fit-content;
+    padding: 3rem;
+    height: 400px !important;
+
+}
+
+
+#technology_service_container .technology-wrapper .technology-card figure img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#technology_service_container .technology-wrapper .technology-card article{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: center;
+    height:400px;
+    /* align-self: stretch; */
+}
+
+#technology_service_container .technology-wrapper .technology-card article button{
+    padding: 1rem;
+    border-radius:.2rem ;
+}
+
+#technology_service_container .technology-wrapper .technology-card p{
+    margin: 0;
+    color: black;
+    text-align: left;
+    font-size: .9rem;
+}
+
+#technology_service_container .technology-wrapper .technology-card h2{
+    color: var(--primary2-color);
+    font-weight: 600;
+}
+
+
+
+@media only screen and (max-width : 1000px){
+    #technology_service_container{
+        padding: 4.5rem;
+        margin-top: 5rem;
+
+    }
+    
+    #technology_service_container h1{
+        font-size: 2.8rem;
+    }
+    
+    #technology_service_container p{
+        font-size: 1rem;
+    }
+
+    #technology_service_container .technology-wrapper .technology-card article {
+    width: calc(100% - 50%);
+    height: fit-content;
+    padding:0rem;
+    height: 400px !important;
+
+}
+
+    
+    #technology_service_container .technology-wrapper .technology-card{
+   flex-direction: column !important;
+}
+
+#technology_service_container .technology-wrapper .technology-card figure {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+#technology_service_container .technology-wrapper .technology-card article {
+    width: calc(100%);
+    height: fit-content;
+    padding: 3rem;
+    height: 400px !important;
+
+}
+
+}
+
+
+@media only screen and (max-width : 800px){
+    #technology_service_container{
+        padding: 4rem;
+    }
+    
+    #technology_service_container h1{
+        font-size: 2.5rem;
+    }
+    
+    #technology_service_container p{
+        font-size: 1rem;
+    }
+    #technology_service_container .technology-wrapper .technology-card figure {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+ #technology_service_container .technology-wrapper .technology-card article{
+    height: fit-content !important;
+    padding: 0;
+    margin-bottom: 1rem;
+ }
+}
+
+@media only screen and (max-width : 700px){
+    #technology_service_container{
+        padding: 3.5rem;
+    }
+    
+    #technology_service_container h1{
+        font-size: 2.2rem;
+    }
+    
+    #technology_service_container p{
+        font-size: 1rem;
+    }
+        #technology_service_container .technology-wrapper .technology-card figure {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+}
+
+@media only screen and (max-width : 600px){
+    #technology_service_container{
+        padding: 3rem;
+    }
+    
+    #technology_service_container h1{
+        font-size: 2rem;
+    }
+    
+    #technology_service_container p{
+        font-size: 1rem;
+    }
+        #technology_service_container .technology-wrapper .technology-card figure {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+#technology_service_container p{
+    width: 100%;
+    margin-left: 0%;
+}
+}
+
+@media only screen and (max-width : 500px){
+    #technology_service_container{
+        padding: 2.5rem;
+    }
+    
+    #technology_service_container h1{
+        font-size: 1.8rem;
+    }
+    
+    #technology_service_container p{
+        font-size: 1rem;
+    }
+    #technology_service_container{
+    margin-top: 5rem;
+}
+}
+
+@media only screen and (max-width : 400px){
+    #technology_service_container{
+        padding: 2rem;
+    }
+    
+    #technology_service_container h1{
+        font-size: 1.5rem;
+    }
+    
+    #technology_service_container p{
+        font-size: 1rem;
+    }
+
+        #technology_service_container{
+    margin-top: 8rem;
+}
+}
+
+

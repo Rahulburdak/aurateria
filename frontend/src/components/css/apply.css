@@ -1,0 +1,132 @@
+#apply_container{
+    padding: 5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    background-color: var(--primary-color);
+}
+
+#apply_container .back{
+    border-radius: .1rem;
+    width: fit-content;
+    display: flex;
+    gap: .2rem;
+    align-items: center;
+
+}
+
+#apply_container  a{
+    color: var(--white-color);
+    text-decoration: none;
+}
+
+#apply_container .apply-wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 80%;
+    margin: auto;
+    background-color: white;
+    overflow: hidden;
+}
+
+#apply_container .apply-wrapper figure{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background-color: white;
+}
+
+#apply_container .apply-wrapper figure img{
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    aspect-ratio: 20 / 9;
+}
+
+#apply_container .apply-wrapper article{
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    background-color: white;
+    padding: 2rem;
+}
+
+#apply_container .apply-wrapper article h1{
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+
+#apply_container .apply-wrapper article p{
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+#apply_container form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background-color: white;
+    padding: 2rem;
+}
+
+#apply_container form .double-input{
+    display: flex;
+    gap: 1rem;
+}
+
+#apply_container form .double-input div{
+    width: calc(50% - .5rem);
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+#apply_container form .double-input div label ,
+#apply_container form .double-input div input{
+    width: 100%;
+}
+
+#apply_container form .double-input div input{
+    border: 1px solid var(--dark-gray-color);
+    padding: .5rem;
+    outline: none;
+    border-radius: .2rem;
+}
+
+#apply_container form .double-input div input:focus{
+    border: 1px solid var(--secondary-color);
+}
+
+#apply_container form .single-input{
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+#apply_container form .single-input input{
+    border: 1px solid var(--dark-gray-color);
+    padding: .5rem;
+    outline: none;
+    border-radius: .2rem;
+}
+
+#apply_container form .single-input input:focus{
+    border: 1px solid var(--secondary-color);
+}
+
+#apply_container form .button-container{
+    display: flex;
+    justify-content: center;
+
+}
+
+#apply_container form select{
+    padding: .5rem;
+    border: 1px solid var(--dark-gray-color);
+}
+
+#apply_container form .button-container button{
+    padding: 1rem;
+    border-radius: .2rem;
+}

@@ -1,0 +1,80 @@
+#notify_parent{
+    display: flex;
+    justify-content: center;
+    left: 0;
+    width: 100%;
+    position: fixed;
+    border-radius: .2rem;
+    padding: 0;
+    z-index: 1000;
+    animation: notify .3s ease-in-out 0s forwards ;
+}
+
+.remove_notify{
+        animation: notify_remove .3s ease-in-out 0s forwards !important;
+
+}
+
+
+
+#notify_cotainer{
+       background-color: var(--secondary-color);
+               border-radius: 3rem;
+
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+#notify_cotainer div{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: var(--secondary-color);
+
+}
+
+#notify_cotainer  p{
+    font-size: 1.3rem;
+    color: var(--primary-color);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+#notify_cotainer  button{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    color: var(--secondary-color) !important;
+    font-weight: bolder !important;
+}
+
+
+#notify_cotainer button:hover{
+    background-color: var(--primary2-color);
+    cursor: pointer;
+}
+@keyframes notify {
+    from{
+        top: -6rem;
+    }
+    to{
+        top: 3rem;
+    }
+}
+
+@keyframes notify_remove {
+    from{
+        top: 3rem;
+    }
+    to{
+        top: -6rem;
+    }
+}

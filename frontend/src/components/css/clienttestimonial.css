@@ -1,0 +1,307 @@
+#client_testimonial_container{
+    padding: 0rem 0rem 5rem 0rem;
+    display: flex;
+    flex-direction: column;
+    /* gap: 3rem; */
+        overflow: hidden;
+}
+#client_testimonial_container .client-1{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+#client_testimonial_container .client-1 h1{
+    font-size: 3rem;
+    text-align: center;
+    color: var(--secondary-color);
+
+}
+
+#client_testimonial_container .client-1 .handmade-wrapper{
+    width: 100dvw;
+    position: relative;
+}
+
+#client_testimonial_container .handmade-wrapper img{
+   position: absolute;
+}
+
+
+#client_testimonial_container .handmade-wrapper img:not(:first-child){
+    position: absolute;
+    width: 150px;
+    height: auto;
+    max-height: 200px;
+    transform: translateY(-10px);
+    transition: transform ease-in-out .3s;
+   
+ }
+
+#client_testimonial_container .handmade-wrapper .handmade-bgclient{
+    width: 100dvw;
+    height: auto;
+    max-height: 500px;
+    position: relative;
+    
+}
+
+#client_testimonial_container .handmade-wrapper .handmade-bgclient:before{
+
+}
+
+#client_testimonial_container .handmade-wrapper .handmade-globe{
+    top: 45%;
+    left: 7%;
+}
+
+#client_testimonial_container .handmade-wrapper .handmade-home{
+    top: 38%;
+    left: 30%;
+}
+
+#client_testimonial_container .handmade-wrapper .handmade-trophy{
+    top: 30%;
+    right: 26%;
+}
+
+#client_testimonial_container .handmade-wrapper .handmade-map{
+    top: 47%;
+    right: 5%;
+}
+
+#client_testimonial_container .handmade-wrapper img:not(:first-child):hover{
+    scale: 1.2;
+    transition: all ease-in-out .3s;
+}
+#client_testimonial_container .client-2{
+    display: flex;
+    position: relative;
+    padding-bottom: 2rem;
+    width: 100dvw;
+}
+
+#client_testimonial_container .client-2 .slider-parent{
+    display: flex;
+    flex-wrap: nowrap;
+    padding-bottom: 2rem;
+    transition: all ease-in-out .3s;
+}
+
+#client_testimonial_container .client-2 .review-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    min-width: 100dvw;
+    gap: 1.5rem;
+}
+
+#client_testimonial_container .client-2 .review-card img{
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    max-height: 200px;
+    border-radius: 50px;
+    background-color: rgb(254, 253, 253);
+    border: 1px solid rgba(186, 181, 181, 0.54);
+}
+
+#client_testimonial_container .client-2 .review-card p{
+    width: 60%;
+    position: relative;
+    text-align: center;
+}
+
+#client_testimonial_container .client-2 .review-card p::before{
+    content: "";
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    background: url('../assets/client/quotation-mark.png') no-repeat center/cover;
+    top: -2.5rem;
+    left: -4rem;
+}
+
+#client_testimonial_container .client-2 .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+}
+
+#client_testimonial_container .client-2 .overlay img{
+    position: absolute;
+    left: 16%;
+    top: 30% !important;
+    width: 50px;
+    transition: tranform ease-in-out .3s;
+}
+
+#client_testimonial_container .client-2 .overlay .overlay-path-traker{
+    position: absolute;
+    bottom: 0rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    height: 1rem;
+    width: fit-content;
+    display: flex;
+    gap: .5rem;
+}
+
+#client_testimonial_container .client-2 .overlay .overlay-path-traker span{
+    background-color: var(--light-gray-color);
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+}
+
+#client_testimonial_container .client-2 .overlay .overlay-path-traker .current-slide{
+    width: 20px;
+    height: 8px;
+    border-radius: 10px;
+    background-color: var(--gray-color);
+    transition: all ease-in-out .3s;
+}
+#client_testimonial_container .client-2 .overlay .overlay-btn{
+    position: absolute;
+    height: 100%;
+    top: 0 !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 2;
+   
+}
+#client_testimonial_container .client-2 .overlay .left-btn{
+    top: 60%;
+    left: 8%;    
+}
+#client_testimonial_container .client-2 .overlay .right-btn{
+    top: 60%;
+    right: 8%;
+}
+
+
+@media only screen and (max-width : 1000px){
+    #client_testimonial_container{
+        padding: 4.5rem;
+        padding-inline: 0rem;
+    }
+    #client_testimonial_container .client-1{
+        display: flex;
+        flex-direction: column;
+        gap: 0rem;
+    }
+    
+    #client_testimonial_container .client-1 h1{
+        font-size: 2.8rem;
+    }
+    #client_testimonial_container .handmade-wrapper img:not(:first-child){
+        width: 130px;
+        max-height: 180px; 
+     }  
+     #client_testimonial_container .client-2 .review-card p::before{
+        width:55px;
+        height: 55px;
+        
+    }  
+
+    
+}
+
+@media only screen and (max-width : 800px){
+    #client_testimonial_container{
+        padding: 4rem;
+        padding-inline: 0rem;
+    }    
+    #client_testimonial_container .client-1 h1{
+        font-size: 2.5rem;
+    }
+    #client_testimonial_container .handmade-wrapper img:not(:first-child){
+        width: 110px;
+        max-height: 150px; 
+     } 
+     #client_testimonial_container .client-2 .review-card p::before{
+        width:50px;
+        height: 50px;
+    } 
+
+}
+
+@media only screen and (max-width : 700px){
+    #client_testimonial_container{
+        padding: 3.5rem;
+        padding-inline: 0rem;
+    }    
+    #client_testimonial_container .client-1 h1{
+        font-size: 2.2rem;
+    }
+    #client_testimonial_container .handmade-wrapper img:not(:first-child){
+        width: 90px;
+        max-height: 180px; 
+     } 
+     #client_testimonial_container .client-2 .review-card p::before{
+        width:45px;
+        height: 45px;
+        top: -2rem;
+        left: -3.5rem;
+    } 
+
+}
+
+@media only screen and (max-width : 600px){
+    #client_testimonial_container{
+        padding: 3rem;
+        padding-inline: 0rem;
+    }    
+    #client_testimonial_container .client-1 h1{
+        font-size: 2rem;
+    }
+    #client_testimonial_container .handmade-wrapper img:not(:first-child){
+        width: 80px;
+        max-height: 180px; 
+     } 
+     #client_testimonial_container .client-2 .review-card p::before{
+        width:40px;
+        height: 40px;
+        top: -1.8rem;
+        left: -3.1rem;
+    } 
+
+}
+
+@media only screen and (max-width : 500px){
+    #client_testimonial_container{
+        padding: 2.5rem;
+        padding-inline: 0rem;
+    }    
+    #client_testimonial_container .client-1 h1{
+        font-size: 1.8rem;
+    }
+    #client_testimonial_container .handmade-wrapper img:not(:first-child){
+        width: 70px;
+        max-height: 180px; 
+     }
+
+}
+
+@media only screen and (max-width : 400px){
+    #client_testimonial_container{
+        padding: 2rem;
+        padding-inline: 0rem;
+    }    
+    #client_testimonial_container .client-1 h1{
+        font-size: 1.5rem;
+    }
+    #client_testimonial_container .handmade-wrapper img:not(:first-child){
+        width: 50px;
+        max-height: 180px; 
+     }
+}
+
+
+

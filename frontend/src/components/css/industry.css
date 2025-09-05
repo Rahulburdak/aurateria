@@ -1,0 +1,203 @@
+#industry_container{
+    padding: 5rem 5rem 5rem 5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+#industry_container .industry-1{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+#industry_container .industry-1 h1{
+    font-size: 3rem;
+    text-align: center;
+    color: var(--secondary-color);
+
+}
+#industry_container .industry-1 h1 span{
+    font-size: 3rem;
+    text-align: center;
+    color: var(--primary-color);
+
+}
+
+
+#industry_container .industry-1 p{
+    color: var(--primary-color);
+    font-weight: 400;
+    font-size: 1rem;
+    text-align: center;
+}
+
+#industry_container .industry-2{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem; 
+}
+
+#industry_container .industry-2 .industry-box{
+    display: flex;
+    flex-direction: column;
+    gap: 0rem;
+    width: calc((100% - 8rem) / 5);
+    align-items: center;
+    border: 3px solid var(--white-color);
+    border-radius: 10px;
+    transition: transform ease-in-out .3s , border ease-in-out .3s;
+}
+#industry_container .industry-2 .industry-box img{
+    height: 80px;
+    width: auto;
+    max-width: 100px;
+}
+
+#industry_container .industry-2 .industry-box p{
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+
+#industry_container .industry-2 .industry-box:hover{
+    cursor: pointer;
+    /* border: 3px solid var(--primary-color); */
+    transform: translateY(-7px);
+}
+
+@media only screen and (max-width : 1000px){
+    #industry_container{
+        padding: 4.5rem;
+        gap: 2.8rem;
+    }
+    #industry_container .industry-1{
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    
+    #industry_container .industry-1 h1 , 
+    #industry_container .industry-1 h1 span{
+        font-size: 2.8rem;
+    }
+    #industry_container .industry-2{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.9rem; 
+    }
+    
+    #industry_container .industry-2 .industry-box{
+        width: calc((100% - 7.6rem) / 5);
+    }
+    #industry_container .industry-2 .industry-box img{
+        height: 80px;
+        width: auto;
+    }
+}
+
+@media only screen and (max-width : 800px){
+    #industry_container{
+        padding: 4rem;
+        gap: 2.5rem;
+    }
+    #industry_container .industry-1 h1 , 
+    #industry_container .industry-1 h1 span{
+        font-size: 2.5rem;
+    }
+    #industry_container .industry-2{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.8rem; 
+    }
+    
+    #industry_container .industry-2 .industry-box{
+        width: calc((100% - 5.4rem) / 4) !important;
+    }
+    #industry_container .industry-2 .industry-box img{
+        height: 75px;
+        width: auto;
+    }
+
+    
+}
+
+@media only screen and (max-width : 700px){
+    #industry_container{
+        padding: 3.5rem;
+        gap: 2.5rem;
+    }
+    #industry_container .industry-1 h1 , 
+    #industry_container .industry-1 h1 span{
+        font-size: 2.2rem;
+    }
+    #industry_container .industry-2{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.7rem; 
+    }
+    
+    #industry_container .industry-2 .industry-box{
+        width: calc((100% - 3.4rem) / 3) !important;
+    }
+    #industry_container .industry-2 .industry-box img{
+        height: 70px;
+        width: auto;
+    }
+
+    
+}
+
+
+@media only screen and (max-width : 600px){
+    #industry_container{
+        padding: 3rem;
+        margin-top: 1rem;
+        gap: 2.5rem;
+    }
+    #industry_container .industry-1 h1 , 
+    #industry_container .industry-1 h1 span{
+        font-size: 2rem;
+    }
+    #industry_container .industry-2{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.6rem; 
+    }
+    
+    #industry_container .industry-2 .industry-box{
+        width: calc((100% - 3.2rem) / 2) !important;
+    }
+    #industry_container .industry-2 .industry-box img{
+        height: 80px;
+        width: auto;
+    }
+
+    
+}
+
+@media only screen and (max-width : 500px){
+    #industry_container{
+        padding: 2.5rem;
+        gap: 2.5rem;
+    }
+    #industry_container .industry-1 h1 , 
+    #industry_container .industry-1 h1 span{
+        font-size: 1.8rem;
+    }
+
+    
+}
+
+
+@media only screen and (max-width : 400px){
+    #industry_container{
+        padding: 2rem;
+        gap: 2.5rem;
+    }
+    #industry_container .industry-1 h1 , 
+    #industry_container .industry-1 h1 span{
+        font-size: 1.5rem;
+    }
+
+    
+}

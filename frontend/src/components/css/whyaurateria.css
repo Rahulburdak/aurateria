@@ -1,0 +1,238 @@
+#why_container{
+    padding: 5rem 5rem 5rem 5rem;
+    display: flex;
+    gap: 2rem;
+    background-color: var(--primary-color);
+}
+
+#why_container .why{
+    width: calc((100% - 2rem) / 2);
+}
+
+#why_container .why-1{
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+}
+
+#why_container .why-1 h1{
+    font-size: 3rem;
+    color: var(--secondary-color);
+
+}
+
+#why_container .why-1 h5{
+    color: var();
+    font-size: 1.3rem;
+    font-weight: bold;
+    background: linear-gradient(to right, #518DCA, #FF822E);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+
+#why_container .why-1 p{
+    color: white;
+    font-weight: 200;
+    font-size: 1rem;
+}
+
+#why_container .why-2 .why-card-container{
+    height: 400px;
+    overflow-y: scroll;
+}
+
+#why_container .why-2 .why-card-container::-webkit-scrollbar{
+    width: 3px;
+
+}
+
+#why_container .why-2 .why-card-container::-webkit-scrollbar-thumb{
+    background-color: var(--white-color);
+    border-radius: 10px;
+}
+
+#why_container .why-2 .why-card-container::-webkit-scrollbar-track{
+    background-color: var(--primary-color);
+}
+
+.why-card-1{
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+    margin-bottom: 1rem;
+    background-color: #022E5B;
+    padding: 1rem;
+}
+
+.why-card-1 div{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.why-card-1 div h2{
+    font-size: 2rem;
+    color: var(--secondary-color);
+}
+
+.why-card-1 div figure img{
+    height: 60px;
+    width: auto;
+    max-width: 100px;
+}
+
+.why-card-1 p{
+    color: white;
+    font-weight: 200;
+    font-size: .9rem;
+}
+
+@media only screen and (max-width : 1000px){
+    #why_container{
+        padding: 4.5rem;
+        gap: 1.8rem;
+    }
+    
+    #why_container .why{
+        width: calc((100% - 1.8rem) / 2);
+    }
+    #why_container .why-1 h1{
+        font-size: 2.8rem;
+    
+    }
+    
+    #why_container .why-1 h5{
+        font-size: 1.28rem;
+    }
+    .why-card-1 div h2{
+        font-size: 1.9rem;
+        color: var(--secondary-color);
+    }
+}
+
+
+@media only screen and (max-width : 800px){
+    #why_container{
+        padding: 4rem;
+        gap: 1.7rem;
+    }
+    
+    #why_container .why{
+        width: calc((100% - 1.7rem) / 2);
+    }
+    #why_container .why-1 h1{
+        font-size: 2.5rem;
+    
+    }
+    
+    #why_container .why-1 h5{
+        font-size: 1.25rem;
+    }
+    .why-card-1 div h2{
+        font-size: 1.8rem;
+        color: var(--secondary-color);
+    }
+}
+
+
+@media only screen and (max-width : 700px){
+    #why_container{
+        padding:3.5rem;
+        display: flex;
+        flex-direction: column;
+        gap: 1.6rem;
+    }
+    
+    #why_container .why{
+        width: 100%;
+    }
+    #why_container .why-1 h1{
+        font-size: 2.2rem;
+    
+    }
+    
+    #why_container .why-1 h5{
+        font-size: 1.25rem;
+    }
+    .why-card-1 div h2{
+        font-size: 1.7rem;
+        color: var(--secondary-color);
+    }
+}
+
+@media only screen and (max-width : 600px){
+    #why_container{
+        padding:3rem;
+        display: flex;
+        flex-direction: column;
+        gap: 1.6rem;
+    }
+    
+    #why_container .why{
+        width: 100%;
+    }
+    #why_container .why-1 h1{
+        font-size: 2rem;
+    
+    }
+    
+    #why_container .why-1 h5{
+        font-size: 1.24rem;
+    }
+    .why-card-1 div h2{
+        font-size: 1.6rem;
+        color: var(--secondary-color);
+    }
+}
+
+@media only screen and (max-width : 500px){
+    #why_container{
+        padding:2.5rem;
+        display: flex;
+        flex-direction: column;
+        gap: 1.6rem;
+    }
+    
+    #why_container .why{
+        width: 100%;
+    }
+    #why_container .why-1 h1{
+        font-size: 1.8rem;
+    
+    }
+    
+    #why_container .why-1 h5{
+        font-size: 1.23rem;
+    }
+    .why-card-1 div h2{
+        font-size: 1.5rem;
+        color: var(--secondary-color);
+    }
+}
+
+@media only screen and (max-width : 400px){
+    #why_container{
+        padding:2rem;
+        display: flex;
+        flex-direction: column;
+        gap: 1.6rem;
+    }
+    
+    #why_container .why{
+        width: 100%;
+    }
+    #why_container .why-1 h1{
+        font-size: 1.5rem;
+    
+    }
+    
+    #why_container .why-1 h5{
+        font-size: 1.21rem;
+    }
+    .why-card-1 div h2{
+        font-size: 1.4rem;
+        color: var(--secondary-color);
+    }
+}

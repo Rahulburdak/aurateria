@@ -1,0 +1,213 @@
+
+#consultation_container{
+    padding: 5rem;
+    display: flex;
+    background-color: var(--product-form-bgc);
+    gap: 3rem;
+}
+
+#consultation_container .consultation-1{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: calc((100% - 3rem) / 2);
+}
+
+#consultation_container .consultation h1{
+    font-size: 3rem ;
+    color: var(--primary-color);
+}
+
+#consultation_container .consultation h2{
+    font-size: 1.8rem ;
+    color: var(--primary-color);
+}
+#consultation_container .consultation-1{
+    width: calc((100% - 3rem) / 2);
+}
+
+#consultation_container .consultation-1 form{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#consultation_container .consultation-1 form .form-part{
+    display: flex;
+    gap: 1rem;
+}
+
+#consultation_container .consultation-1 form input ,
+#consultation_container .consultation-1 form textarea{
+    padding: .5rem;
+    border: 3px solid transparent;
+    border-radius: 7px;
+    transition: border ease-in-out .3s;
+    width: 100%;
+}
+
+#consultation_container .consultation-1 form input:focus ,
+#consultation_container .consultation-1 form textarea:focus{
+    border: 3px solid var(--primary-color);
+    outline: none;
+}
+
+#consultation_container .consultation-1 form input::placeholder , 
+#consultation_container .consultation-1 form textarea::placeholder{
+    color: var(--gray-color);
+}
+
+.consultation-2 img{
+    width: 100%;
+    height: auto;
+    max-height: 100%;
+}
+
+
+@media only screen and (max-width : 1000px){
+    
+#consultation_container{
+    padding: 4.5rem;
+    gap: 2.8rem;
+}
+
+#consultation_container .consultation-1{
+    width: calc((100% - 2.8rem) / 2);
+}
+
+#consultation_container .consultation h1{
+    font-size: 2.8rem ;
+}
+
+#consultation_container .consultation h2{
+    font-size: 1.7rem ;
+}
+#consultation_container .consultation-1{
+    width: calc((100% - 2.8rem) / 2);
+}
+#consultation_container .consultation-1 p{
+    display: none;
+}
+}
+
+@media only screen and (max-width : 800px){
+        
+#consultation_container{
+    padding: 4rem;
+    gap: 2.5rem;
+}
+
+#consultation_container .consultation-1{
+    width: 100% !important;
+}
+#consultation_container .consultation-2{
+    display: none;
+}
+#consultation_container .consultation-1 p{
+    display: block;
+}
+
+#consultation_container .consultation h1{
+    font-size: 2.5rem ;
+}
+
+#consultation_container .consultation h2{
+    font-size: 1.6rem ;
+}
+#consultation_container .consultation-1{
+    width: calc((100% - 2.5rem) / 2);
+}
+}
+
+@media only screen and (max-width : 700px){
+        
+    #consultation_container{
+        padding: 3.5rem;
+        gap: 2.2rem;
+    }
+    
+    #consultation_container .consultation-1{
+        width: 100%;
+    }
+    #consultation_container .consultation-2{
+        display: none;
+    }
+    
+    #consultation_container .consultation h1{
+        font-size: 2.2rem ;
+    }
+    
+    #consultation_container .consultation h2{
+        font-size: 1.5rem ;
+    }
+
+    }
+
+    @media only screen and (max-width : 600px){
+        
+        #consultation_container{
+            padding: 3rem;
+            gap: 2rem;
+        }
+        
+        #consultation_container .consultation-1{
+            width: calc((100% - 2rem) / 2);
+        }
+        
+        #consultation_container .consultation h1{
+            font-size: 2rem ;
+        }
+        
+        #consultation_container .consultation h2{
+            font-size: 1.4rem ;
+        }
+        #consultation_container .consultation-1{
+            width: calc((100% - 2rem) / 2);
+        }
+        }
+
+        @media only screen and (max-width : 500px){
+        
+            #consultation_container{
+                padding: 2.5rem;
+                gap: 1.8rem;
+            }
+            
+            #consultation_container .consultation-1{
+                width: calc((100% - 1.8rem) / 2);
+            }
+            
+            #consultation_container .consultation h1{
+                font-size: 1.8rem ;
+            }
+            
+            #consultation_container .consultation h2{
+                font-size: 1.3rem ;
+            }
+            #consultation_container .consultation-1{
+                width: calc((100% - 1.8rem) / 2);
+            }
+            }
+
+            @media only screen and (max-width : 400px){
+        
+                #consultation_container{
+                    padding: 2rem;
+                    gap: 1.5rem;
+                }
+                
+                #consultation_container .consultation-1{
+                    width: calc((100% - 1.5rem) / 2);
+                }
+                
+                #consultation_container .consultation h1{
+                    font-size: 1.5rem ;
+                }
+                
+                #consultation_container .consultation h2{
+                    font-size: 1.2rem ;
+                }
+                #consultation_container .consultation-1{
+                    width: calc((100% - 1.5rem) / 2);
+                }
+                }

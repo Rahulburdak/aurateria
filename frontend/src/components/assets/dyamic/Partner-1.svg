@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100" height="100" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="radial-gradient" cx="0.543" cy="0.13" r="1.109" gradientTransform="matrix(0.999, 0.039, -0.039, 0.999, 0.005, -0.021)" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#00a8ff"/>
+      <stop offset="0.254" stop-color="#37b1db"/>
+      <stop offset="0.647" stop-color="#4ad1fb"/>
+      <stop offset="1" stop-color="#31b9ff"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-2" cx="0.631" cy="0.123" r="1.188" gradientTransform="matrix(0.967, 0.254, -0.254, 0.967, 0.037, -0.131)" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0.221" stop-color="#fff8f7"/>
+      <stop offset="0.563" stop-color="#f6ffff"/>
+      <stop offset="0.983" stop-color="#bdfff6"/>
+      <stop offset="1" stop-color="#ffc6bc"/>
+    </radialGradient>
+  </defs>
+  <g id="Clearly_Defined_Processes" data-name="Clearly Defined Processes" transform="translate(-617.821 -105.874)">
+    <g id="Group_133" data-name="Group 133" transform="translate(617.821 105.874)">
+      <g id="Group_132" data-name="Group 132">
+        <path id="Path_626" data-name="Path 626" d="M342.824,166.116l-50.642,28.273a10.54,10.54,0,0,1-14.341-4.065l-28.273-50.642a10.54,10.54,0,0,1,4.065-14.341l50.642-28.273a10.54,10.54,0,0,1,14.341,4.065l28.273,50.642A10.54,10.54,0,0,1,342.824,166.116Z" transform="translate(-248.228 -95.728)" fill="url(#radial-gradient)"/>
+        <path id="Path_627" data-name="Path 627" d="M344.338,182.183,288.8,198.894a10.54,10.54,0,0,1-13.13-7.057L258.956,136.3a10.54,10.54,0,0,1,7.056-13.13l55.541-16.711a10.54,10.54,0,0,1,13.13,7.057l16.711,55.541A10.54,10.54,0,0,1,344.338,182.183Z" transform="translate(-255.175 -102.675)" fill="url(#radial-gradient-2)"/>
+      </g>
+    </g>
+    <g id="target-svgrepo-com" transform="translate(643.008 127.061)">
+      <path id="Path_1719" data-name="Path 1719" d="M397.241,31.1l.4-4.418a1.849,1.849,0,0,1,.534-1.14l3.958-3.958a.925.925,0,0,1,1.308,0l3.315,3.315a.925.925,0,0,1,0,1.308L402.8,30.163a1.849,1.849,0,0,1-1.14.534Z" transform="translate(-355.635 -19.079)" fill="#ff6464"/>
+      <circle id="Ellipse_63" data-name="Ellipse 63" cx="22.19" cy="22.19" r="22.19" transform="translate(0 9.247)" fill="#707487"/>
+      <circle id="Ellipse_64" data-name="Ellipse 64" cx="16.643" cy="16.643" r="16.643" transform="translate(5.547 14.794)" fill="#00d2ff"/>
+      <circle id="Ellipse_65" data-name="Ellipse 65" cx="11.095" cy="11.095" r="11.095" transform="translate(11.095 20.342)" fill="#ff6464"/>
+      <circle id="Ellipse_66" data-name="Ellipse 66" cx="5.548" cy="5.548" r="5.548" transform="translate(16.642 25.889)" fill="#ffe164"/>
+      <path id="Path_1720" data-name="Path 1720" d="M203.96,32.361a.925.925,0,0,1-.654-1.578L233.817.272a.924.924,0,0,1,1.307,1.307L204.613,32.091A.921.921,0,0,1,203.96,32.361Z" transform="translate(-181.77 0)" fill="#464655"/>
+      <path id="Path_1721" data-name="Path 1721" d="M484.749.272a.924.924,0,0,0-1.307,0L481.863,1.85l1.307,1.307,1.578-1.578A.924.924,0,0,0,484.749.272Z" transform="translate(-431.394 0)" fill="#ff6464"/>
+    </g>
+  </g>
+</svg>

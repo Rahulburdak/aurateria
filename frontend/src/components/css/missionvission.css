@@ -1,0 +1,140 @@
+#mission_container{
+    padding: 5rem;
+    position: relative;
+}
+
+#mission_container h1{
+    font-size: 3rem;
+    text-align: center;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+    
+}
+
+#mission_container p{
+    text-align: center;
+    width: 70%;
+    margin: auto;
+    position: relative;
+    overflow: visible;
+}
+
+#mission_container .quatation{
+    position: absolute;
+    top: 15%;
+    left: 34%;
+    
+}
+
+#mission_container .quatation img{
+    width: 50px;
+    height: auto;
+}
+
+#mission_container p::before{
+    content: '';
+    background: url('../assets/about/quatation.png') no-repeat center center;
+    background-size: contain;
+    position: absolute;
+    top: -1rem;
+    left: -2.8rem;
+    z-index: 2;
+    width: 50px;
+    height: 50px;
+} 
+
+@media only screen and (max-width : 1000px){
+    #mission_container{
+        padding: 4.5rem;
+    }
+    
+    #mission_container h1{
+        font-size: 2.8rem;
+        margin-bottom: .9rem;
+        
+    }
+    
+    #mission_container p{
+        width: 72%;
+    }
+}
+
+@media only screen and (max-width : 800px){
+    #mission_container{
+        padding: 4rem;
+    }
+    
+    #mission_container h1{
+        font-size: 2.5rem;
+        margin-bottom: .8rem;
+        
+    }
+    
+    #mission_container p{
+        width: 74%;
+    }
+}
+
+@media only screen and (max-width : 700px){
+    #mission_container{
+        padding: 3.5rem;
+    }
+    
+    #mission_container h1{
+        font-size: 2.2rem;
+        margin-bottom: .7rem;
+        
+    }
+    
+    #mission_container p{
+        width: 76%;
+    }
+}
+
+@media only screen and (max-width : 600px){
+    #mission_container{
+        padding: 3rem;
+    }
+    
+    #mission_container h1{
+        font-size: 2rem;
+        margin-bottom: .6rem;
+        
+    }
+    
+    #mission_container p{
+        width: 78%;
+    }
+}
+
+@media only screen and (max-width : 500px){
+    #mission_container{
+        padding: 2.5rem;
+    }
+    
+    #mission_container h1{
+        font-size: 1.8rem;
+        margin-bottom: .5rem;
+        
+    }
+    
+    #mission_container p{
+        width: 80%;
+    }
+}
+
+@media only screen and (max-width : 400px){
+    #mission_container{
+        padding: 2rem;
+    }
+    
+    #mission_container h1{
+        font-size: 1.5rem;
+        margin-bottom: .5rem;
+        
+    }
+    
+    #mission_container p{
+        width: 82%;
+    }
+}

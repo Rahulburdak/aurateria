@@ -1,0 +1,149 @@
+#current_opening_conntainer{
+    padding: 5rem;
+
+}
+
+ .heading-jobs{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+}
+
+ .heading-jobs h1{
+    font-size: 3rem;
+    color: var(--secondary-color);
+    text-align: center;
+}
+
+.heading-jobs p{
+    font-size: 1rem;
+    text-align: center;
+    
+}
+
+#current_opening_conntainer .job-opening-wrapper{
+    padding-top: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+}  
+
+#current_opening_conntainer .job-opening-wrapper .card-job-opening{
+    border-bottom: 2px solid var(--light-black-color);
+    width:100%;
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+    padding: .5rem;
+}
+
+#current_opening_conntainer .job-opening-wrapper .card-job-opening:first-child{
+    border-top: 2px solid var(--light-black-color);
+
+}
+
+#current_opening_conntainer .job-opening-wrapper .card-job-opening h3{
+    width: 35%;
+    font-size: 1rem;
+}
+
+#current_opening_conntainer .job-opening-wrapper .card-job-opening h3:first-child{
+    font-weight: 600;
+}
+
+.btn-job-card {
+    display: flex;
+    /* border: 1px solid red; */
+    width: 100%;
+    justify-content: center;
+}
+
+.btn-job-card .btn{
+    border: 2px solid var(--light-black-color);
+    margin-top: 1rem;
+
+}
+
+#current_opening_conntainer a{
+    text-decoration: none;
+}
+
+
+@media only screen and (max-width : 1000px){
+    #current_opening_conntainer{
+        padding: 4.5rem;
+    
+    }
+
+     .heading-jobs h1{
+        font-size: 2.8rem;
+    }
+    #current_opening_conntainer .job-opening-wrapper .card-job-opening{
+        gap: 2.5rem;
+
+    }
+}
+
+@media only screen and (max-width : 800px){
+    #current_opening_conntainer{
+        padding: 4rem;
+    
+    }
+
+     .heading-jobs h1{
+        font-size: 2.5rem;
+    }
+    #current_opening_conntainer .job-opening-wrapper .card-job-opening{
+        gap: 1rem;
+        flex-direction: column;
+        align-items: flex-start;
+
+    }
+    #current_opening_conntainer .job-opening-wrapper .card-job-opening h3{
+        width: 100%;
+        font-size: 1rem;
+    }
+}
+
+@media only screen and (max-width : 700px){
+    #current_opening_conntainer{
+        padding: 3.5rem;
+    }
+     .heading-jobs h1{
+        font-size: 2.2rem;
+    }
+}
+
+@media only screen and (max-width : 600px){
+    #current_opening_conntainer{
+        padding: 3rem;
+    
+    }
+
+     .heading-jobs h1{
+        font-size: 2rem;
+    }
+}
+
+@media only screen and (max-width : 500px){
+    #current_opening_conntainer{
+        padding: 2.5rem;
+    
+    }
+
+     .heading-jobs h1{
+        font-size: 1.8rem;
+    }
+}
+
+@media only screen and (max-width : 400px){
+    #current_opening_conntainer{
+        padding: 2rem;
+    
+    }
+
+     .heading-jobs h1{
+        font-size: 1.5rem;
+    }
+}

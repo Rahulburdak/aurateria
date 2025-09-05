@@ -1,0 +1,548 @@
+#offer_services_container {
+    height: fit-content;
+    overflow-x: hidden !important;
+    box-sizing: border-box !important;
+}
+ .marquee-wrapper {
+    overflow: hidden;
+    padding: 5rem;
+    width: 100%;
+  }
+  
+ .marquee {
+    display: flex;
+    gap: 3rem;
+    animation: scroll 20s linear 0s infinite alternate-reverse ;
+    width: max-content;
+  }
+  
+   .marquee figure {
+    margin: 0;
+    height: fit-content;
+    width: fit-content;
+  }
+  
+ .marquee img {
+    height: 60px;
+    width: auto;
+    display: block;
+    cursor: pointer;
+    transition: scale ease-in-out .3s , transform ease-in-out .3s;
+  }
+
+ .marquee img:hover{
+    scale: 1.1;
+    transform: translateY(-7px);
+  }
+  
+  @keyframes scroll {
+    from {
+      transform: translateX(0%);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+
+  /* text css */
+  .offer-service-text{
+    padding: 0rem 5rem 5rem 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .offer-service-text h1{
+    width: 60dvw;
+    font-size: 3rem;
+    text-align: center;
+    line-height: 1.8cap;
+    color: var(--primary-color);
+  }
+
+  .offer-service-text h1 span{
+    font-family: "Fjalla One", sans-serif;
+    display: inline-block;
+    transform-origin: center;
+    color: var(--primary-color);
+  }
+
+  .offer-service-text h1 .next-line{
+    display: block;
+  }
+
+
+  /* service main */
+  .services-heading{
+    padding: 0 5rem 1.5rem 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .services-heading h1{
+    text-align: center;
+    font-size: 3rem;
+    color: var(--secondary-color);
+    
+  }
+
+  .services-heading p{
+    text-align: center;
+    width: 80dvw;
+    color: var(--primary-color);
+  }
+
+  .services-box-container{
+    padding: 0 0rem 5rem 0rem;
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    position: relative;
+    gap: 0;
+  }
+
+  .services-box-container .services-box{
+    display: flex;
+    flex-direction: column;
+    width: 25%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  .services-box-container .services-box div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2rem 1.5rem 2rem 1.5rem;
+    width: 100%;
+    cursor: pointer;
+  }
+
+ 
+
+  .services-box-container .services-box div h3{
+    /* font-size: 1rem; */
+  }
+
+  .services-box-container .services-box div h3 , .services-box-container .services-box div p{
+    color: var(--white-color);
+    text-transform: uppercase;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    width: 100%;
+    text-align: start;
+  }
+
+  .services-box-container .services-box div figure {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start; 
+  }
+  
+  .services-box-container .services-box div figure img {
+    transition: transform 0.3s ease-in-out;
+    transform: translateX(0); 
+  }
+  
+  .services-box-container .services-box div:hover > figure img {
+    transform: translateX(50%); 
+    scale: 1.1;
+  }
+  .services-box-container .services-box div img{
+    height: 80px;
+    width: auto;
+  }
+
+  .services-box-container .services-box-1{
+    background-image: url('../assets/services/services-1.png');
+  }
+  
+  .services-box-container .services-box-2{
+    background-image: url('../assets/services/services-2.png');
+  }
+
+  .services-box-container .services-box-3{ 
+    background-image: url('../assets/services/services-3.png');
+  }
+
+  .services-box-container .services-box-4{
+    background-image: url('../assets/services/services-4.png');
+  }
+
+  .services-box-container .center-line{
+    position: absolute;
+    top: calc(50% - 2.5rem);
+    transform: translateY(-50%);
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-color: var(--white-color);
+  }
+
+  .services-box-container .services-box > div{
+    position: relative;
+    border: 1px solid white;
+    overflow: hidden;
+  }
+
+  .services-box-container .services-dropbox {
+    position: absolute;
+    height: 100%;
+    top: -100%;
+    left: 0px;
+    width: 100%;
+    color: var(--white-color);
+    background-color: var(--primary-color);
+    transition: top ease-in-out .5s;
+  }
+  
+  .services-box-container .services-box > div:hover .services-dropbox {
+    top: 0px;
+    left: 0px;
+  }
+  
+
+  .services-box-container .services-dropbox p{
+    white-space: normal; 
+    word-break: break-word;
+    overflow: hidden;
+  }
+
+
+  /* media queries  */
+  @media only screen and (max-width : 1000px){
+    .marquee-wrapper {
+      padding: 4.5rem;
+    }
+    
+   .marquee {
+      gap: 2.5rem;
+    }  
+
+   .marquee img {
+      height: 55px;
+      width: auto;
+    }
+
+    .offer-service-text{
+      padding: 0rem 5rem 5rem 5rem;
+    }
+  
+    .offer-service-text h1{
+      width: 60dvw;
+      font-size: 2.8rem;
+      line-height: 1.8cap;
+    }
+    .services-heading{
+      padding: 0 5rem 1.5rem 5rem;
+      gap: 1.5rem;
+    }
+  
+    .services-heading h1{
+      font-size: 3rem;
+    }
+    .services-box-container{
+      padding: 0 0rem 5rem 0rem;
+    }
+  
+    .services-box-container .services-box{
+      width: 25%;
+    }
+    .services-box-container .services-box div{
+      gap: 1rem;
+      padding: 1.8rem 1.4rem 1.8rem 1.4rem;
+      width: 100%;
+    }
+
+    .services-box-container .services-box div h3{
+      font-size: 1rem;
+    }
+  
+  
+    .services-box-container .services-box div img{
+      height: 80px;
+      width: auto;
+    }
+  
+  
+
+  }
+
+  @media only screen and (max-width : 800px){
+    .marquee-wrapper {
+      padding: 4rem;
+    }
+    
+   .marquee {
+      gap: 2.2rem;
+    }  
+      
+   .marquee img {
+      height: 50px;
+      width: auto;
+    }
+    .offer-service-text{
+      padding: 0rem 4.5rem 4.5rem 4.5rem;
+    }
+  
+    .offer-service-text h1{
+      width: 60dvw;
+      font-size: 2.5rem;
+      line-height: 1.8cap;
+    }
+    .services-heading{
+      padding: 0 4.5rem 1.4rem 4.5rem;
+      gap: 1.4rem;
+    }
+  
+    .services-heading h1{
+      font-size: 2.5rem;
+      
+    }
+    .services-box-container{
+      padding: 0 0rem 4.5rem 0rem;
+    }
+  
+    .services-box-container .services-box{
+      width: 50%;
+    }
+    .services-box-container .services-box div{
+      gap: 1rem;
+      padding: 1.7rem 1.3rem 1.7rem 1.3rem;
+      width: 100%;
+    }
+    .services-box-container .services-box div h3{
+      font-size: .95rem;
+    }
+  
+  
+    .services-box-container .services-box div img{
+      height: 75px;
+      width: auto;
+    }
+  }
+
+
+  @media only screen and (max-width : 700px){
+    .marquee-wrapper {
+      padding: 3.5rem;
+    }
+    
+   .marquee {
+      gap: 2rem;
+    }  
+      
+   .marquee img {
+      height: 45px;
+      width: auto;
+    }
+    .offer-service-text{
+      padding: 0rem 4rem 4rem 4rem;
+    }
+  
+    .offer-service-text h1{
+      width: 60dvw;
+      font-size: 2.1rem;
+      line-height: 1.8cap;
+    }
+    .services-heading{
+      padding: 0rem 4rem 1.3rem 4rem;
+      gap: 1.3rem;
+    }
+  
+    .services-heading h1{
+      font-size: 2.1rem;
+      
+    }
+    .services-box-container{
+      padding: 0 0rem 4rem 0rem;
+    }
+  
+    .services-box-container .services-box{
+      width: 50%;
+    }
+    .services-box-container .services-box div{
+      padding: 1.6rem 1.2rem 1.6rem 1.2rem;
+    }
+    .services-box-container .services-box div h3{
+      font-size: .9rem;
+    }
+  
+  
+    .services-box-container .services-box div img{
+      height: 70px;
+      width: auto;
+    }
+  }
+
+
+  @media only screen and (max-width : 600px){
+    .marquee-wrapper {
+      padding: 3rem;
+    }
+    
+   .marquee {
+      gap: 1.8rem;
+    }  
+      
+   .marquee img {
+      height: 40px;
+      width: auto;
+    }
+    .offer-service-text{
+      padding: 0rem 3.5rem 3.5rem 3.5rem;
+    }
+  
+    .offer-service-text h1{
+      width: 60dvw;
+      font-size: 1.8rem;
+      line-height: 1.8cap;
+    }
+    .services-heading{
+      padding: 0rem 3.5rem 1.3rem 3.5rem;
+      gap: 1.2rem;
+    }
+  
+    .services-heading h1{
+      font-size: 1.8rem;
+      
+    }
+    .services-box-container{
+      padding: 0 0rem 3.5rem 0rem;
+    }
+  
+    .services-box-container .services-box{
+      width: 50%;
+    }
+    .services-box-container .services-box div{
+      gap: 1rem;
+      padding: 1.5rem 1.1rem 1.5rem 1.1rem;
+      width: 100%;
+    }
+    .services-box-container .services-box div h3{
+      font-size: .88rem;
+    }
+  
+  
+    .services-box-container .services-box div img{
+      height: 65px;
+      width: auto;
+    }
+  }
+
+
+  @media only screen and (max-width : 500px){
+    .marquee-wrapper {
+      padding: 2.5rem;
+    }
+    
+   .marquee {
+      gap: 1.6rem;
+    }  
+      
+   .marquee img {
+      height: 35px;
+      width: auto;
+    }
+    .offer-service-text{
+      padding: 0rem 3rem 3rem 3rem;
+    }
+  
+    .offer-service-text h1{
+      width: 60dvw;
+      font-size: 1.5rem;
+      line-height: 1.8cap;
+    }
+    .services-heading{
+      padding: 0 3rem 1.1rem 3rem;
+      gap: 1.1rem;
+    }
+  
+    .services-heading h1{
+      font-size: 1.5rem;
+      
+    }
+    .services-box-container{
+      padding: 0 0rem 3rem 0rem;
+    }
+  
+    .services-box-container .services-box{
+      width: 50%;
+    }
+    .services-box-container .services-box div{
+      gap: 1rem;
+      padding: 1.4rem 1rem 1.4rem 1rem;
+      width: 100%;
+    }
+    .services-box-container .services-box div h3{
+      font-size: .85rem;
+    }
+  
+  
+    .services-box-container .services-box div img{
+      height: 60px;
+      width: auto;
+    }
+  }
+
+  @media only screen and (max-width : 400px){
+    .marquee-wrapper {
+      padding: 2rem;
+    }
+    
+   .marquee {
+      gap: 1.4rem;
+    }  
+      
+   .marquee img {
+      height: 30px;
+      width: auto;
+    }
+    .offer-service-text{
+      padding: 0rem 2rem 2rem 2rem;
+    }
+  
+    .offer-service-text h1{
+      width: 60dvw;
+      font-size: 1.3rem;
+      line-height: 1.8cap;
+    }
+    .services-heading{
+      padding: 0 2rem 1rem 2rem;
+      gap: 1.4rem;
+    }
+  
+    .services-heading h1{
+      font-size: 1.3rem;
+      
+    }
+    .services-box-container{
+      padding: 0 0rem 2rem 0rem;
+    }
+  
+    .services-box-container .services-box{
+      width: 50%;
+    }
+    .services-box-container .services-box div{
+      gap: 1rem;
+      padding: 1.3rem 1rem 1.3rem 1rem;
+      width: 100%;
+    }
+    .services-box-container .services-box div h3{
+      font-size: .82rem;
+    }
+  
+  
+    .services-box-container .services-box div img{
+      height: 55px;
+      width: auto;
+    }
+    
+  }
+  

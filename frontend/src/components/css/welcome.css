@@ -1,0 +1,65 @@
+#welcome_container {
+  position: fixed;
+  z-index: 1001;
+  height: 100dvh;
+  width: 100dvw;
+  /* background-color: var(--primary-color); */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all ease-in-out 5s;
+  animation: welcome 5s ease-in-out 0 forwards;
+}
+
+.welcome {
+  background-color: var(--secondary-color);
+  height: 100dvh;
+  width: 100dvw;
+  transition: all ease-in-out 1s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.welcome h1 {
+  color: white;
+  text-align: center;
+  font-size: 12rem !important;
+  font-weight: 800 !important;
+  transition: all ease-in-out 0.5s;
+}
+
+@media only screen and (max-width: 1200px) {
+  .welcome h1 {
+    font-size: 10rem !important;
+  }
+}
+
+@media only screen and (max-width: 1000px) {
+  .welcome h1 {
+    font-size: 9rem !important;
+  }
+}
+
+@media only screen and (max-width: 800px) {
+  .welcome h1 {
+    font-size: 8rem !important;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .welcome h1 {
+    font-size: 6rem !important;
+  }
+}
+
+@media only screen and (max-width: 500px) {
+  .welcome h1 {
+    font-size: 4rem !important;
+  }
+}
+
+@media only screen and (max-width: 360px) {
+  .welcome h1 {
+    font-size: 3rem !important;
+  }
+}

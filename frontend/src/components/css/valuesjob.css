@@ -1,0 +1,111 @@
+#values_live_container{
+    padding: 5rem;
+}
+
+#values_live_container .heading-jobs span{
+    color: var(--primary2-color);
+}
+
+#values_live_container .value-wrapper{
+    padding-top: 5rem;
+    display: flex;
+    gap: 3rem;
+}
+
+#values_live_container .card-values{
+    width: calc((100% - 6rem) / 3);
+}
+
+ #values_live_container .card-values span{
+    color: var(--secondary-color);
+    font-weight: 800;
+}
+ #values_live_container .card-values  h1{
+    font-size: 2rem;
+    color: var(--primary2-color);
+    text-transform: uppercase;
+}
+
+ #values_live_container .card-values p{
+    font-size: .95rem;
+}
+
+
+@media only screen and (max-width : 1000px){
+    #values_live_container{
+        padding: 4.5rem;
+    }
+    #values_live_container .value-wrapper{
+        padding-top: 4.5rem;
+        gap: 2.5rem;
+    }
+    
+    #values_live_container .card-values{
+        width: calc((100% - 5rem) / 3);
+    }
+    
+     #values_live_container .card-values  h1{
+        font-size: 1.9rem;
+    }
+    
+}
+
+@media only screen and (max-width : 800px){
+    #values_live_container{
+        padding: 4rem;
+    }
+    #values_live_container .value-wrapper{
+        padding-top: 4rem;
+        gap: 2.2rem;
+    }
+    
+    #values_live_container .card-values{
+        width: calc((100% - 4.4rem) / 3);
+    }
+    
+     #values_live_container .card-values  h1{
+        font-size: 1.8rem;
+    }
+    
+}
+
+@media only screen and (max-width : 700px){
+    #values_live_container{
+        padding: 3.5rem;
+    }
+    #values_live_container .value-wrapper{
+        padding-top: 4rem;
+        gap: 2.2rem;
+        flex-direction: column;
+    }
+    
+    #values_live_container .card-values{
+        width: calc(100%);
+    }
+    
+     #values_live_container .card-values  h1{
+        font-size: 1.8rem;
+    }
+    
+}
+
+@media only screen and (max-width : 600px){
+    #values_live_container{
+        padding: 3rem;
+    }
+    
+}
+
+@media only screen and (max-width : 500px){
+    #values_live_container{
+        padding: 2.5rem;
+    }
+    
+}
+
+@media only screen and (max-width : 400px){
+    #values_live_container{
+        padding: 2rem;
+    }
+    
+}

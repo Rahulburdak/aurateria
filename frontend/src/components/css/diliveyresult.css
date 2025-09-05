@@ -1,0 +1,132 @@
+#driving_success_cotainer{
+    padding: 5rem 5rem 5rem 5rem;
+    
+}
+
+#driving_success_cotainer h1{
+    font-size: 3rem;
+    text-align: center;
+    color: var(--secondary-color);
+}
+
+#driving_success_cotainer p{
+    font-size: 1rem;
+    color: var(--primary-color);
+    text-align: center;
+    width: 80%;
+    margin-left: 10%;
+    margin-block: 1rem 2rem;
+}
+
+#driving_success_cotainer .driving-wrapper{
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+#driving_success_cotainer .driving-wrapper .driving-card{
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    width: calc((100% - 4rem) / 3);
+}
+
+#driving_success_cotainer .driving-wrapper .driving-card img{
+    width: 100%;
+    height: 300px;
+}
+
+#driving_success_cotainer .driving-wrapper .driving-card h3{
+    color: var(--primary2-color);
+}
+
+#driving_success_cotainer .driving-wrapper .driving-card p{
+    margin: 0;
+    text-align: left;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;      /* Show only 2 lines */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: .95rem;
+}
+
+@media only screen and (max-width : 1000px){
+    #driving_success_cotainer{
+        padding: 4.5rem;
+    }
+
+    
+        #driving_success_cotainer h1{
+        font-size: 2.8rem;
+    }
+    
+
+}
+
+@media only screen and (max-width : 800px){
+    #driving_success_cotainer{
+        padding: 4rem;
+    }
+
+    
+        #driving_success_cotainer h1{
+        font-size: 2.5rem;
+    }
+
+}
+
+@media only screen and (max-width : 700px){
+    #driving_success_cotainer{
+        padding: 3.5rem;
+    }
+
+    
+        #driving_success_cotainer h1{
+        font-size: 2.2rem;
+    }
+
+    #driving_success_cotainer .driving-wrapper .driving-card{
+    width: calc((100%));
+    align-items: center;
+}
+
+
+#driving_success_cotainer .driving-wrapper .driving-card img{
+    width: 100%;
+    height: auto;
+}
+    
+   
+}
+
+@media only screen and (max-width : 600px){
+    #driving_success_cotainer{
+        padding: 3rem;
+    }
+
+        #driving_success_cotainer h1{
+        font-size: 2rem;
+    }
+    
+   
+}
+
+@media only screen and (max-width : 500px){
+    #driving_success_cotainer{
+        padding: 2.5rem;
+    }
+
+        #driving_success_cotainer h1{
+        font-size: 1.8rem;
+    }
+     
+}
+@media only screen and (max-width : 400px){
+    #driving_success_cotainer{
+        padding: 2rem;
+    }  
+       #driving_success_cotainer h1{
+        font-size: 1.5rem;
+    }
+}

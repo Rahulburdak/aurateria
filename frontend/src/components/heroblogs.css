@@ -1,0 +1,195 @@
+#hero_blogs_container{
+    background-color: var(--light-gray-color);
+    height: fit-content;
+    position: relative;
+    gap: 2rem;
+}
+
+#hero_blogs_container .hero-wrapper{
+    display: flex;
+    padding: 5rem;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: start;
+}
+
+#hero_blogs_container p{
+ width: 80%;
+}
+
+#hero_blogs_container .hero-wrapper h1{
+    color: var(--primary2-color);
+    font-size: 5rem;
+}
+
+#hero_blogs_container .hero-wrapper h1 span{
+    color: var(--secondary-color);
+}
+
+
+#hero_blogs_container .hero-wrapper button{
+    border: 2px solid var(--primary2-color);
+    padding: 1rem;
+    color: var(--primary-color);
+}
+
+#hero_blogs_container .hero-wrapper button:hover{
+    transform: translateY(-7px);
+    border: 2px solid var(--secondary-color);
+}
+#hero_blogs_container .blogs-hero-img{
+    position: absolute;
+    top: 0px;
+    right : 0px;
+    width: auto;
+    height: 100%;
+    z-index: 0;
+    /* border: 1px solid red; */
+}
+
+#hero_blogs_container .blogs-hero-img  figure{
+    height: 100%;
+}
+
+#hero_blogs_container .blogs-hero-img img{
+    height: 100%;
+    width: auto;
+    /* border: 1px solid red; */
+
+}
+
+#hero_blogs_container a{
+    text-decoration: none;
+}
+
+
+@media only screen and (max-width : 1000px){
+    #hero_blogs_container{
+        gap: 1.9rem;
+    }
+    
+    #hero_blogs_container p{
+     width: 75%;
+    }
+    
+    #hero_blogs_container .hero-wrapper h1{
+        font-size: 4.5rem;
+    }
+    
+    #hero_blogs_container .hero-wrapper button{
+        padding: .9rem;
+    }
+    
+#hero_blogs_container .hero-wrapper{
+    padding: 4.5rem;
+
+}
+
+}
+
+@media only screen and (max-width : 800px){
+    #hero_blogs_container{
+        gap: 1.8rem;
+    }
+    
+    #hero_blogs_container p{
+     width: 72%;
+    }
+    
+    #hero_blogs_container .hero-wrapper h1{
+        font-size: 4rem;
+    }
+    
+    #hero_blogs_container .hero-wrapper button{
+        padding: .8rem;
+    }
+    #hero_blogs_container .hero-wrapper{
+        padding: 4rem;
+    
+    }
+}
+
+@media only screen and (max-width : 700px){
+    #hero_blogs_container{
+        gap: 1.7rem;
+    }
+    
+    #hero_blogs_container p{
+     width: 70%;
+    }
+    
+    #hero_blogs_container .hero-wrapper h1{
+        font-size: 3.5rem;
+    }
+    
+    #hero_blogs_container .hero-wrapper button{
+        padding: .7rem;
+    }
+    #hero_blogs_container .hero-wrapper{
+        padding: 3.5rem;
+    
+    }
+}
+
+@media only screen and (max-width : 600px){
+    #hero_blogs_container{
+        gap: 1.6rem;
+    }
+    
+    #hero_blogs_container p{
+     width: 100%;
+    }
+    
+    #hero_blogs_container .hero-wrapper h1{
+        font-size: 2.5rem
+    }
+    
+    #hero_blogs_container .hero-wrapper button{
+        padding: .7rem;
+    }
+    #hero_blogs_container .hero-wrapper{
+        padding: 3.5rem;
+        padding-top: 4rem;
+    
+    }
+    #hero_blogs_container .blogs-hero-img img{
+        height: 100%;
+        width: auto;
+        /* border: 1px solid red; */
+        display: none;
+    
+    }
+}
+
+
+@media only screen and (max-width : 500px){
+    #hero_blogs_container{
+        gap: 1.6rem;
+    }
+    
+    #hero_blogs_container .hero-wrapper h1{
+        font-size: 2.5rem
+    }
+    
+    #hero_blogs_container .hero-wrapper button{
+        padding: .7rem;
+    }
+
+}
+
+@media only screen and (max-width : 400px){
+    #hero_blogs_container{
+        gap: 1.5rem;
+    }
+    
+
+    
+    #hero_blogs_container .hero-wrapper h1{
+        font-size: 2rem
+    }
+    
+    #hero_blogs_container .hero-wrapper button{
+        padding: .6rem;
+    }
+
+}

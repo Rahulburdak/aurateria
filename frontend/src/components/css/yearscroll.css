@@ -1,0 +1,107 @@
+#year_scroll_container{
+    padding: 5rem;
+    height: 100dvh;
+    border: 1px solid red;
+    position: relative;
+}
+#year_scroll_container .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    /* background-color: black; */
+    z-index: 2;
+    height: 100%;
+    width: 100%;
+}
+
+.learn-slider{
+    display: flex;
+    gap: 5rem;
+    flex-direction: column;
+}
+
+.learn-slider .the2020 h1:last-child{
+    color: var(--secondary-color);
+    position: relative;
+}
+
+.learn-slider .the2020 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.learn-slider .the2020 h1{
+    font-size: 10rem;
+    color: var(--primary-color);
+    font-weight: 800;
+    display: inline-block;
+}
+
+.learn-scroller-wrapper{
+    display: flex;
+    transform: translateX(100%);
+    gap: 5rem;
+    /* transition: all ease-in-out .5s !important; */
+}
+
+.learn-scroll-card{
+    display: flex;
+    /* position: relative; */
+    gap: 2rem;
+}
+
+.learn-scroll-card h1{
+    font-size: 10rem;
+    color: var(--primary-color);
+    font-weight: 800;
+    display: inline-block;
+}
+
+.learn-scroll-card:last-child h1{
+    color: var(--secondary-color);
+}
+
+.inner-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background-color: var(--primary-color);
+    padding: 2rem;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.inner-card h3{
+    font-size: 3rem;
+    text-transform: uppercase;
+    color : var(--white-color);
+}
+
+.inner-card p{
+    color: var(--white-color);
+    display: -webkit-box;
+    overflow: hidden;
+}
+
+#top_observer{
+    position: absolute;
+    top: 1rem;
+    z-index: 10001;
+    right: 0;
+    height: 1px;
+    background-color: red;
+    width: 10rem;
+
+}
+#bottom_observer{
+    position: absolute;
+    bottom: 1rem;
+    right: 0;
+    height: 1px;
+    background-color: red;
+    width: 10rem;
+    z-index: 10001;
+
+}
+

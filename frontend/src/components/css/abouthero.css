@@ -1,0 +1,258 @@
+#hero_container{
+    padding: 5rem;
+    background-image: url('../assets/about/hero.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+#hero_container #exp_container{
+    height: 100%;
+    color: var(--white-color);
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+}
+
+#hero_container #exp_container h1{
+    font-size: 6rem;
+    text-align: center;
+}
+
+#hero_container #exp_container p{
+    text-align: center;
+    font-size: .9rem;
+    color: var(--white-gray-color);
+    width: 70%;
+  
+}
+
+#hero_container #exp_container .exp-wrapper{
+    display: flex;
+    gap: 8rem;
+    justify-content: center;
+    color: var(--white-color);
+}
+
+#hero_container #exp_container .exp-wrapper div{
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    align-items: center;
+}
+
+#hero_container #exp_container .exp-wrapper div span {
+    display: flex;
+    align-items: center;
+}
+
+#hero_container #exp_container .exp-wrapper div span h3{
+    font-size: 3.5rem;
+    font-weight: 800;
+}
+
+#hero_container #exp_container .exp-wrapper div span label{
+    font-size: 3.5rem;
+    font-weight: 800;
+}
+
+#hero_container #exp_container .exp-wrapper div  p{
+    color: var(--white-color) !important;
+    margin: 0;
+    font-weight: 600;
+    width: 100% !important;
+}
+
+
+@media only screen and (max-width : 1000px){
+    #hero_container{
+        padding: 4.5rem;
+    }
+
+    #hero_container #exp_container{
+        gap: 1.9rem;
+    }
+    
+    #hero_container #exp_container h1{
+        font-size: 5.5rem;
+    }
+    
+    #hero_container #exp_container p{
+        width: 72%;
+      
+    }
+    
+#hero_container #exp_container .exp-wrapper{
+    gap: 7rem;
+}
+
+#hero_container #exp_container .exp-wrapper div span h3{
+    font-size: 3rem;
+    font-weight:800;
+}
+
+#hero_container #exp_container .exp-wrapper div span label{
+    font-size: 3rem;
+    font-weight: 800;
+}
+
+}
+
+@media only screen and (max-width : 800px){
+    #hero_container{
+        padding: 4rem;
+    }
+    #hero_container #exp_container{
+        gap: 1.8rem;
+    }
+    
+    #hero_container #exp_container h1{
+        font-size: 5rem;
+    }
+    
+    #hero_container #exp_container p{
+        width: 75%;
+      
+    }
+    #hero_container #exp_container .exp-wrapper{
+        gap: 5rem;
+    }
+    
+    #hero_container #exp_container .exp-wrapper div span h3{
+        font-size: 2.5rem;
+        font-weight:800;
+    }
+    
+    #hero_container #exp_container .exp-wrapper div span label{
+        font-size: 2.5rem;
+        font-weight: 800;
+    }
+}
+
+@media only screen and (max-width : 700px){
+    #hero_container{
+        padding: 3.5rem;
+    }
+    #hero_container #exp_container{
+        gap: 1.7rem;
+    }
+    
+    #hero_container #exp_container h1{
+        font-size: 4.5rem;
+    }
+    
+    #hero_container #exp_container p{
+        width: 78%;
+      
+    }
+    #hero_container #exp_container .exp-wrapper{
+        gap: 4.5rem;
+    }
+    
+    #hero_container #exp_container .exp-wrapper div span h3{
+        font-size: 2.2rem;
+        font-weight:800;
+    }
+    
+    #hero_container #exp_container .exp-wrapper div span label{
+        font-size: 2.2rem;
+        font-weight: 800;
+    }
+}
+
+@media only screen and (max-width : 600px){
+    #hero_container{
+        padding: 3rem;
+    }
+    #hero_container #exp_container{
+        gap: 1.6rem;
+    }
+    
+    #hero_container #exp_container h1{
+        font-size: 4rem;
+    }
+    
+    #hero_container #exp_container p{
+        width: 80%;
+      
+    }
+    #hero_container #exp_container .exp-wrapper{
+        gap: 3.5rem;
+    }
+    
+    #hero_container #exp_container .exp-wrapper div span h3{
+        font-size: 1.8rem;
+        font-weight:800;
+    }
+    
+    #hero_container #exp_container .exp-wrapper div span label{
+        font-size: 1.8rem;
+        font-weight: 800;
+    }
+}
+
+@media only screen and (max-width : 500px){
+    #hero_container{
+        padding: 2.5rem;
+    }
+    #hero_container #exp_container{
+        gap: 1.5rem;
+    }
+    
+    #hero_container #exp_container h1{
+        font-size: 3.5rem;
+    }
+    
+    #hero_container #exp_container p{
+        width: 82%;
+      
+    }
+    #hero_container #exp_container .exp-wrapper{
+        gap: 2rem;
+        flex-wrap: wrap;
+    }
+    
+    #hero_container #exp_container .exp-wrapper div span h3{
+        font-size: 1.2rem;
+        font-weight:800;
+    }
+    
+    #hero_container #exp_container .exp-wrapper div span label{
+        font-size: 1.2rem;
+        font-weight: 800;
+    }
+}
+@media only screen and (max-width : 400px){
+    #hero_container{
+        padding: 2rem;
+    }
+    #hero_container #exp_container{
+        gap: 1.4rem;
+    }
+    
+    #hero_container #exp_container h1{
+        font-size: 3rem;
+    }
+    
+    #hero_container #exp_container p{
+        width: 85%;
+      
+    }
+    #hero_container #exp_container .exp-wrapper{
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+    
+    #hero_container #exp_container .exp-wrapper div span h3{
+        font-size: 1rem;
+        font-weight:800;
+    }
+    
+    #hero_container #exp_container .exp-wrapper div span label{
+        font-size: 1rem;
+        font-weight: 800;
+    }
+}

@@ -1,0 +1,322 @@
+#tackstack_container{
+    padding: 5rem 5rem 5rem 5rem;
+   
+
+}
+#tackstack_container .tech-heading{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+}
+#tackstack_container h1{
+    font-size: 3rem;
+    text-align: center;
+    color: var(--secondary-color);
+} 
+
+#tackstack_container p{
+    text-align: center;
+    width: 80dvw;
+    color: var(--primary-color);
+} 
+#tackstack_container .stack-box-container{
+    padding-top: 2rem;
+    display: flex;
+    overflow: hidden;
+    gap: 3rem;
+    
+}
+
+#tackstack_container .stack-box-container .stack-box{
+    background-color: var(--primary-color);
+    border-radius: 10px;
+    height: fit-content;
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 1rem;
+    color: white;
+    
+}
+
+#tackstack_container .stack-box-container .stack-box h3{
+    font-size: 1.5rem;
+}
+
+#tackstack_container .stack-box-container .stack-box img{
+    height: 50px;
+    width: auto;
+}
+
+.stack-box-container .marquee-wrapper {
+    overflow: hidden;
+    padding: 5rem;
+    width: 100%;
+    /* background-color: grey; */
+  }
+
+  .stack-box-container .marquee {
+    display: flex;
+    gap: 3rem;
+    animation: scroll 10s linear 0s infinite alternate-reverse ;
+    width: max-content;
+  }
+
+  @media only screen and (max-width : 1000px){
+    #tackstack_container{
+        padding: 4.5rem;
+    }
+
+    #tackstack_container .tech-heading{
+        gap: .95rem;
+    }
+    #tackstack_container h1{
+        font-size: 2.8rem;
+    } 
+    
+    #tackstack_container p{
+        width: 80dvw;
+
+    } 
+    #tackstack_container .stack-box-container{
+        padding-top: 1.9rem;
+        gap: 3rem;
+        
+    }
+    
+    #tackstack_container .stack-box-container .stack-box{
+        gap: 2rem;
+        padding: .9rem;
+    }
+    
+    #tackstack_container .stack-box-container .stack-box h3{
+        font-size: 1.4rem;
+    }
+    
+    #tackstack_container .stack-box-container .stack-box img{
+        height: 45px;
+    }
+    
+    .stack-box-container .marquee-wrapper {
+        overflow: hidden;
+        padding: 4.5rem;
+      }
+    
+      .stack-box-container .marquee {
+        gap: 2.5rem;
+      }
+  }
+
+  @media only screen and (max-width : 800px){
+    #tackstack_container{
+        padding: 4rem;
+    }
+
+    #tackstack_container .tech-heading{
+        gap: .9rem;
+    }
+    #tackstack_container h1{
+        font-size: 2.5rem;
+    } 
+    
+    #tackstack_container p{
+        width: 80dvw;
+    } 
+    #tackstack_container .stack-box-container{
+        padding-top: 1.8rem;
+        /* gap: 0rem; */
+        
+    }
+    
+    #tackstack_container .stack-box-container .stack-box{
+        gap: 1.8rem;
+        padding: .8rem;
+    }
+    #tackstack_container .stack-box-container .stack-box h3{
+        font-size: 1.35rem;
+    }
+    
+    #tackstack_container .stack-box-container .stack-box img{
+        height: 40px;
+    }
+    
+    .stack-box-container .marquee-wrapper {
+        overflow: hidden;
+        padding: 4rem;
+      }
+    
+      .stack-box-container .marquee {
+        gap: 2.2rem;
+      }
+  }
+
+  @media only screen and (max-width : 700px){
+    #tackstack_container{
+        padding: 3.5rem;
+    }
+
+    #tackstack_container .tech-heading{
+        gap: .85rem;
+    }
+    #tackstack_container h1{
+        font-size: 2.2rem;
+    } 
+    
+    #tackstack_container p{
+        width: 80dvw;
+    } 
+    #tackstack_container .stack-box-container{
+        padding-top: 1.8rem;
+        /* gap: 0rem; */
+        
+    }
+    
+    #tackstack_container .stack-box-container .stack-box{
+        gap: 1.7rem;
+        padding: .7rem;
+    }
+    #tackstack_container .stack-box-container .stack-box h3{
+        font-size: 1.3rem;
+    }
+    
+    #tackstack_container .stack-box-container .stack-box img{
+        height: 38px;
+    }
+    
+    .stack-box-container .marquee-wrapper {
+        overflow: hidden;
+        padding: 3.5rem;
+      }
+    
+      .stack-box-container .marquee {
+        gap: 2rem;
+      }
+  }
+
+  @media only screen and (max-width : 600px){
+    #tackstack_container{
+        padding: 3rem;
+    }
+
+    #tackstack_container .tech-heading{
+        gap: .8rem;
+    }
+    #tackstack_container h1{
+        font-size: 1.8rem;
+    } 
+    
+    #tackstack_container p{
+        width: 80dvw;
+    } 
+    #tackstack_container .stack-box-container{
+        padding-top: 1.7rem;
+    }
+    
+    #tackstack_container .stack-box-container .stack-box{
+        gap: 1.5rem;
+        padding: .6rem;
+    }
+    #tackstack_container .stack-box-container .stack-box h3{
+        font-size: 1.2rem;
+    }
+    
+    #tackstack_container .stack-box-container .stack-box img{
+        height: 35px;
+    }
+    
+    .stack-box-container .marquee-wrapper {
+        overflow: hidden;
+        padding: 3rem;
+      }
+    
+      .stack-box-container .marquee {
+        gap: 1.8rem;
+      }
+  }
+
+  @media only screen and (max-width : 500px){
+    #tackstack_container{
+        padding: 2.5rem;
+    }
+
+    #tackstack_container .tech-heading{
+        gap: .8rem;
+    }
+    #tackstack_container h1{
+        font-size: 1.5rem;
+    } 
+    
+    #tackstack_container p{
+        width: 80dvw;
+    }
+    #tackstack_container .stack-box-container{
+        padding-top: 1.6rem;
+    }
+    
+    #tackstack_container .stack-box-container .stack-box{
+        gap: 1.4rem;
+        padding: .6rem;
+    }
+    #tackstack_container .stack-box-container .stack-box h3{
+        font-size: 1.1rem;
+    }
+    
+    #tackstack_container .stack-box-container .stack-box img{
+        height: 32px;
+    }
+    
+    .stack-box-container .marquee-wrapper {
+        overflow: hidden;
+        padding: 2.5rem;
+      }
+    
+      .stack-box-container .marquee {
+        gap: 1.6rem;
+      } 
+  }
+
+  @media only screen and (max-width : 400px){
+    #tackstack_container{
+        padding: 2rem;
+    }
+
+    #tackstack_container .tech-heading{
+        gap: .8rem;
+    }
+    #tackstack_container h1{
+        font-size: 1.5rem;
+    } 
+    
+    #tackstack_container p{
+        width: 80dvw;
+        font-size: .9rem;
+    } 
+    #tackstack_container .stack-box-container{
+        padding-top: 0rem;
+    }
+    
+    #tackstack_container .stack-box-container .stack-box{
+        gap: 1.2rem;
+        padding: .6rem;
+    }
+    #tackstack_container .stack-box-container .stack-box h3{
+        font-size: 1rem;
+    }
+    
+    #tackstack_container .stack-box-container .stack-box img{
+        height: 30px;
+    }
+    
+    .stack-box-container .marquee-wrapper {
+        overflow: hidden;
+        padding: 2rem;
+      }
+    
+      .stack-box-container .marquee {
+        gap: 1.4rem;
+      } 
+  }
+
+  
